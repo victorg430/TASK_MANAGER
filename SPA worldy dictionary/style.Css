@@ -1,0 +1,163 @@
+:root{
+    --primary-color:#6366f1;
+    --primary-hover:#4f46e5;
+    --background:#f8fafc;
+    --card-bg:#ffffff;
+    --text-main:#0f172a;
+    --text-muted:#64748b;
+    --error-bg:#fee2e2;
+}
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+body{
+    background-color: var(--background);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+}
+.app-container{
+    width: 100%;
+    max-width: 600px;
+}
+header{
+    text-align: center;
+    margin-bottom: 2rem;
+}
+header h1{
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom:0.5rem ;
+}
+header p{
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+#search-form{
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+#search-input{
+    flex:1;
+    padding:1rem;
+    border:2px solid #e2e8f0;
+    border-radius: 8px;
+    front-size: 1rem;
+    outline:none;
+    transition:boarder-color 0.3s ease;
+}
+#search-input{
+    flex: 1;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+button{
+    background-color: var(--primary-color);
+    color:white;
+    border:none;
+    padding:0 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+button:hover{
+    background-color: var(--primary-hover);
+}
+button:active{
+    transform: scale(0.98);
+}
+.hidden{
+    display: none !important;
+}
+#error-message{
+    background-color: var(--error-bg);
+    color:var(--error-text);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+}
+#results-container{
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.world-header{
+    display: flex;
+justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.world-header h2{
+    font-size: 2.5rem;
+    margin-bottom: 0.25rem;
+}
+.phonetic{
+    color: var(--primary-color);
+    font-size: 1.25rem;
+}
+.audio-button{
+    background-color: #e0e7ff;
+    color: var(--primary-color);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+.audio-button:hover{
+    background-color: #c7d2fe;
+}
+.meaning{
+    margin-bottom: 2rem;
+}
+part-of-speech{
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border-bottom:0.5rem ;
+    padding-bottom: 0.5rem;
+}
+.definition{
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+.definition li{
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+}
+.example{
+    color: var(--text-muted);
+    display: block;
+    margin-top: 0.25rem;
+}
+.synonyms{
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.synonyms-label{
+    color:var(--text-muted);
+    font-weight: 600;
+}
+.synonym-tag{
+    background-color: #f1f5f9;
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-size: 0.875rem;
+    color: var(--primary-color);
+}

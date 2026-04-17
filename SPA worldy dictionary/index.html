@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width, initial-scale=1.0">
+    <title>Worldy-Interactive Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <header>
+        <h1>Worldy</h1>
+        <p>Your Interactive Dictionary</p>
+    </header>
+    <main>
+        <form id="search-form">
+            <input
+             type="text"
+             id="search-input"
+             placeholder="Search for a world..."
+             required
+             aria-label="Search for a world"
+             autocomplete="off"     
+            >
+            <button type="submit" aria-label="Search">Search</button>
+        </form>
+
+<div id="error-message" class="hidden"></div>
+<div id="results-container" class="hidden">
+</div>
+    </main>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
